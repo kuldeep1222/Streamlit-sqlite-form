@@ -4,24 +4,24 @@ A simple registration system built using Python, Streamlit, and SQLite.
 
 **This project allows users to:**
 
-Register using a form
-Store data in SQLite database
-Receive confirmation email after registration
+1.Register using a form
+2.Store data in SQLite database
+3.Receive confirmation email after registration
 
 **Features**
-User Registration Form
-SQLite Database Integration
-Automatic Database Creation
-Email Confirmation System
-Clean Streamlit UI
-Secure Environment Variables using .env
+1.User Registration Form
+2.SQLite Database Integration
+3.Automatic Database Creation
+4.Email Confirmation System
+5.Clean Streamlit UI
+6.Secure Environment Variables using .env
 
 **Technologies Used**
-Python
-Streamlit
-SQLite
-SMTP Email Service
-python-dotenv
+Python,
+Streamlit,
+SQLite,
+SMTP Email Service,
+python-dotenv,
 
 **Project Structure**
 project/
@@ -40,4 +40,5 @@ Create a .env file in the project folder.
 
 Example:
 EMAIL_USER=yourgmail@gmail.com
+
 EMAIL_PASS=your_app_password
