@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # coding: utf-8
 
-# In[19]:
+# In[1]:
 
 
 import streamlit as st
@@ -9,9 +9,11 @@ import sqlite3
 import pandas as pd
 import smtplib
 from email.mime.text import MIMEText
+import os
+from dotenv import load_dotenv
 
 
-# In[4]:
+# In[3]:
 
 
 conn = sqlite3.connect("students.db")
@@ -33,7 +35,7 @@ CREATE TABLE IF NOT EXISTS students(
 conn.commit()
 
 
-# In[16]:
+# In[4]:
 
 
 st.title("Student Registration Form")
@@ -54,8 +56,10 @@ if st.button("Submit"):
 
     
 
-    sender_email = "senkul1222@gmail.com"
-    sender_password = "ndso mqib wklo sdqp"
+    load_dotenv()
+
+    sender_email = os.getenv("EMAIL_USER")
+    sender_password = os.getenv("EMAIL_PASS")
 
     receiver_email = email
 
@@ -119,10 +123,10 @@ df = pd.DataFrame(
 st.dataframe(df)
 
 
-# In[18]:
+# In[ ]:
 
 
-
+os.system("streamlit run myform.py")
 
 
 # In[ ]:
